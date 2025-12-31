@@ -1,0 +1,1192 @@
+Uri: https://acscdn.com/script/aclib.js
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\script\aclib.js
+Content Type: text/javascript
+
+Uri: https://ajax.googleapis.com/ajax/libs/jquery/1.7.1/jquery.min.js
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\ajax\libs\jquery\1.7.1\jquery.min.js
+Content Type: text/javascript
+
+Uri: https://ajax.googleapis.com/ajax/libs/jquery/1.8.2/jquery.min.js
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\ajax\libs\jquery\1.8.2\jquery.min.js
+Content Type: text/javascript
+
+Uri: https://alwaysdomain01.online/ads/lib7.js
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\ads\lib7.js
+Content Type: application/javascript
+
+Uri: https://awistats.com/js/script.js
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\js\script.js
+Content Type: application/javascript
+
+Uri: https://capo6play.com/capo.js
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\capo.js
+Content Type: application/javascript
+
+Uri: https://cdn.jsdelivr.net/npm/@clappr/player@0.8/dist/clappr.min.js
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\npm\@clappr\player@0.8\dist\clappr.min.js
+Content Type: application/javascript
+
+Uri: https://cdn.jsdelivr.net/npm/swarmcloud-hls@latest/dist/clappr-p2p-plugin.min.js
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\npm\swarmcloud-hls@latest\dist\clappr-p2p-plugin.min.js
+Content Type: application/javascript
+
+Uri: https://cdn.jsdelivr.net/npm/swarmcloud-hls@latest/dist/p2p-engine.min.js
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\npm\swarmcloud-hls@latest\dist\p2p-engine.min.js
+Content Type: application/javascript
+
+Uri: https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.0/jquery.min.js
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\ajax\libs\jquery\3.7.0\jquery.min.js
+Content Type: application/javascript
+
+Uri: https://deepz.cyou/ads/lib7.js
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\ads\lib7-1.js
+Content Type: application/javascript
+
+Uri: https://fonts.googleapis.com/css?family=Lato:400,700
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\css-1
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh6UVSwiPHA.ttf
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\s\lato\v25\S6u9w4BMUTPHh6UVSwiPHA.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/lato/v25/S6uyw4BMUTPHjx4wWw.ttf
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\s\lato\v25\S6uyw4BMUTPHjx4wWw.ttf
+Content Type: font/ttf
+
+Uri: https://hoca6.com/footy.php?player=desktop&live=ufeed53
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\footy.php.html
+Content Type: text/html
+
+Uri: https://jnbhi.com/tag.min.js
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\tag.min.js
+Content Type: application/javascript
+
+Uri: https://rereyano.ru/
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\index-1.htm
+Content Type: text/html
+
+Uri: https://rereyano.ru/player/capo/171
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\player\capo\171.html
+Content Type: text/html
+
+Uri: https://rereyano.ru/player/capo/173
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\player\capo\173.html
+Content Type: text/html
+
+Uri: https://rereyano.ru/player/capo/56
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\player\capo\56.html
+Content Type: text/html
+
+Uri: https://rereyano.ru/player/capo/58
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\player\capo\58.html
+Content Type: text/html
+
+Uri: https://rereyano.ru/player/capo/59
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\player\capo\59.html
+Content Type: text/html
+
+Uri: https://rereyano.ru/player/capo/70
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\player\capo\70.html
+Content Type: text/html
+
+Uri: https://rereyano.ru/player/capo/75
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\player\capo\75.html
+Content Type: text/html
+
+Uri: https://rereyano.ru/player/capo/81
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\player\capo\81.html
+Content Type: text/html
+
+Uri: https://rereyano.ru/player/capo/82
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\player\capo\82.html
+Content Type: text/html
+
+Uri: https://rereyano.ru/player/capo/87
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\player\capo\87.html
+Content Type: text/html
+
+Uri: https://rereyano.ru/player/capo/88
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\player\capo\88.html
+Content Type: text/html
+
+Uri: https://rereyano.ru/player/capo/97
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\player\capo\97.html
+Content Type: text/html
+
+Uri: https://rereyano.ru/player/capo2/53
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\player\capo2\53.html
+Content Type: text/html
+
+Uri: https://sstatic1.histats.com/0.gif?4469164&101
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\0.gif
+Content Type: image/gif
+
+Uri: https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\beacon.min.js\vcd15cbe7772f49c399c6a5babf22c1241717689176015
+Content Type: text/javascript
+
+Uri: https://storytrench.net/css/embed.min.css?v=0.4
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\css\embed.min.css
+Content Type: text/css
+
+Uri: https://storytrench.net/deb.js
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\deb.js
+Content Type: application/javascript
+
+Uri: https://storytrench.net/embed/0x0agb9il
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\0x0agb9il.html
+Content Type: text/html
+
+Uri: https://storytrench.net/embed/47vpt
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\47vpt.html
+Content Type: text/html
+
+Uri: https://storytrench.net/embed/a31q9
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\a31q9.html
+Content Type: text/html
+
+Uri: https://storytrench.net/embed/ei0swmg4bakyilo
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\ei0swmg4bakyilo.html
+Content Type: text/html
+
+Uri: https://storytrench.net/embed/g6auvbu66y
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\g6auvbu66y.html
+Content Type: text/html
+
+Uri: https://storytrench.net/embed/hmsa6df9
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\hmsa6df9.html
+Content Type: text/html
+
+Uri: https://storytrench.net/embed/l99bacdw776ns
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\l99bacdw776ns.html
+Content Type: text/html
+
+Uri: https://storytrench.net/embed/pu1sgwiscq0e
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\pu1sgwiscq0e.html
+Content Type: text/html
+
+Uri: https://storytrench.net/embed/pz65xpc
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\pz65xpc.html
+Content Type: text/html
+
+Uri: https://storytrench.net/embed/uybh9ztgwiw1cgz
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\uybh9ztgwiw1cgz.html
+Content Type: text/html
+
+Uri: https://storytrench.net/embed/wwcujo0oiatyw93
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\wwcujo0oiatyw93.html
+Content Type: text/html
+
+Uri: https://storytrench.net/embed/xkvfhc3
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\xkvfhc3.html
+Content Type: text/html
+
+Uri: https://storytrench.net/js/jquery.min.js
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\js\jquery.min.js
+Content Type: application/javascript
+
+Uri: https://streamtpcloud.com/global2.php?stream=disney1
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\global2.php-4.html
+Content Type: text/html
+
+Uri: https://streamtpcloud.com/global2.php?stream=disney3
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\global2.php-7.html
+Content Type: text/html
+
+Uri: https://streamtpcloud.com/global2.php?stream=espn
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\global2.php-3.html
+Content Type: text/html
+
+Uri: https://streamtpcloud.com/global2.php?stream=espn2
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\global2.php-5.html
+Content Type: text/html
+
+Uri: https://streamtpcloud.com/global2.php?stream=espnmx
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\global2.php-2.html
+Content Type: text/html
+
+Uri: https://streamtpcloud.com/global2.php?stream=nba1
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\global2.php-9.html
+Content Type: text/html
+
+Uri: https://streamtpcloud.com/global2.php?stream=nba2
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\global2.php-10.html
+Content Type: text/html
+
+Uri: https://streamtpcloud.com/global2.php?stream=peacock1
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\global2.php-6.html
+Content Type: text/html
+
+Uri: https://streamtpcloud.com/global2.php?stream=peacock4
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\global2.php-8.html
+Content Type: text/html
+
+Uri: https://streamtpcloud.com/global2.php?stream=winplus2
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\global2.php-1.html
+Content Type: text/html
+
+Uri: https://streamtpcloud.com/global2.php?stream=winsports
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\global2.php.html
+Content Type: text/html
+
+Uri: https://streamvv33.lat/global1.php?channel=disney2
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\global1.php-4.html
+Content Type: text/html
+
+Uri: https://streamvv33.lat/global1.php?channel=disney4
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\global1.php-5.html
+Content Type: text/html
+
+Uri: https://streamvv33.lat/global1.php?channel=disney5
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\global1.php-8.html
+Content Type: text/html
+
+Uri: https://streamvv33.lat/global1.php?channel=foxdeportes
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\global1.php-2.html
+Content Type: text/html
+
+Uri: https://streamvv33.lat/global1.php?channel=foxone1
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\global1.php.html
+Content Type: text/html
+
+Uri: https://streamvv33.lat/global1.php?channel=foxone2
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\global1.php-1.html
+Content Type: text/html
+
+Uri: https://streamvv33.lat/global1.php?channel=foxone3
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\global1.php-7.html
+Content Type: text/html
+
+Uri: https://streamvv33.lat/global1.php?channel=max2
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\global1.php-6.html
+Content Type: text/html
+
+Uri: https://streamvv33.lat/global1.php?channel=universo
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\global1.php-3.html
+Content Type: text/html
+
+Uri: https://voodc.com/embed/0/0/iLODmJmioIGJgYOSo42ghYl7iJGchJ-V/hoKGlNCImYSNgoqRnYjMurivt5qgh5-1t6y8laW6rM3DvrvMw7zLl8O6z5KlmuLDyK.BqcCruYqI
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\0\0\iLODmJmioIGJgYOSo42ghYl7iJGchJ-V\hoKGlNCImYSNgoqRnYjMurivt5qgh5-1t6y8laW6rM3DvrvMw7zLl8O6z5KlmuLDyK.BqcCruYqI
+Content Type: application/javascript
+
+Uri: https://voodc.com/embed/0/0/l5ODlZmZv4GHeoOSo42ghYl7iJGchM-q/hoKGlNCImYSNgoqRnYjMurivt5qgh5-1t6y8laW6rM3DvrvMw7zLl8O6z5KlmuLDyK.BqcCruYqI
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\0\0\l5ODlZmZv4GHeoOSo42ghYl7iJGchM-q\hoKGlNCImYSNgoqRnYjMurivt5qgh5-1t6y8laW6rM3DvrvMw7zLl8O6z5KlmuLDyK.BqcCruYqI
+Content Type: application/javascript
+
+Uri: https://voodc.com/embed/0/0/lZCDlZnCuoGLfYOSo42ghYl7iJGchMyu/hoKGlNCImYSNgoqRnYjMurivt5qgh5-1t6y8laW6rM3DvrvMw7zLl8O6z5KlmuLDyK.BqcCruYqI
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\0\0\lZCDlZnCuoGLfYOSo42ghYl7iJGchMyu\hoKGlNCImYSNgoqRnYjMurivt5qgh5-1t6y8laW6rM3DvrvMw7zLl8O6z5KlmuLDyK.BqcCruYqI
+Content Type: application/javascript
+
+Uri: https://voodc.com/embed/0/0/n5yDmJmdoYGEe4OSo42ghYl7h5WchLm6/hoKGlNCImYSNgoqRnYjMurivt5qgh5-1t6y8laW6rM3DvrvMw7zLl8O6z5KlmuLDyK.BqcCruYqI
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\0\0\n5yDmJmdoYGEe4OSo42ghYl7h5WchLm6\hoKGlNCImYSNgoqRnYjMurivt5qgh5-1t6y8laW6rM3DvrvMw7zLl8O6z5KlmuLDyK.BqcCruYqI
+Content Type: application/javascript
+
+Uri: https://voodc.com/embed/0/0/nryDmJmnwYGGg4OSo42ghYl7iJGchMzL/hoKGlNCImYSNgoqRnYjMurivt5qgh5-1t6y8laW6rM3DvrvMw7zLl8O6z5KlmuLDyK.BqcCruYqI
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\0\0\nryDmJmnwYGGg4OSo42ghYl7iJGchMzL\hoKGlNCImYSNgoqRnYjMurivt5qgh5-1t6y8laW6rM3DvrvMw7zLl8O6z5KlmuLDyK.BqcCruYqI
+Content Type: application/javascript
+
+Uri: https://voodc.com/embed/0/0/rayDmJnIoYGJf4OSo42ghYl7iJGchOO4/hoKGlNCImYSNgoqRnYjMurivt5qgh5-1t6y8laW6rM3DvrvMw7zLl8O6z5KlmuLDyK.BqcCruYqI
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\0\0\rayDmJnIoYGJf4OSo42ghYl7iJGchOO4\hoKGlNCImYSNgoqRnYjMurivt5qgh5-1t6y8laW6rM3DvrvMw7zLl8O6z5KlmuLDyK.BqcCruYqI
+Content Type: application/javascript
+
+Uri: https://voodc.com/embed/0/0/rHuDmJnA0oGHf4OSo42ghYl7iJGchM7J/hoKGlNCImYSNgoqRnYjMurivt5qgh5-1t6y8laW6rM3DvrvMw7zLl8O6z5KlmuLDyK.BqcCruYqI
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\0\0\rHuDmJnA0oGHf4OSo42ghYl7iJGchM7J\hoKGlNCImYSNgoqRnYjMurivt5qgh5-1t6y8laW6rM3DvrvMw7zLl8O6z5KlmuLDyK.BqcCruYqI
+Content Type: application/javascript
+
+Uri: https://voodc.com/embed/0/0/rrqDlZnOuIGLe4OSo42ghYl7iJGchNnL/hoKGlNCImYSNgoqRnYjMurivt5qgh5-1t6y8laW6rM3DvrvMw7zLl8O6z5KlmuLDyK.BqcCruYqI
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\0\0\rrqDlZnOuIGLe4OSo42ghYl7iJGchNnL\hoKGlNCImYSNgoqRnYjMurivt5qgh5-1t6y8laW6rM3DvrvMw7zLl8O6z5KlmuLDyK.BqcCruYqI
+Content Type: application/javascript
+
+Uri: https://voodc.com/embed/0/0/u5aDlZmfrYGIfIOSo42ghYl7iJGchLLD/hoKGlNCImYSNgoqRnYjMurivt5qgh5-1t6y8laW6rM3DvrvMw7zLl8O6z5KlmuLDyK.BqcCruYqI
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\0\0\u5aDlZmfrYGIfIOSo42ghYl7iJGchLLD\hoKGlNCImYSNgoqRnYjMurivt5qgh5-1t6y8laW6rM3DvrvMw7zLl8O6z5KlmuLDyK.BqcCruYqI
+Content Type: application/javascript
+
+Uri: https://voodc.com/embed/0/0/vK6DlZmwtIGIfoOSo42ghYl7iJGchLzN/hoKGlNCImYSNgoqRnYjMurivt5qgh5-1t6y8laW6rM3DvrvMw7zLl8O6z5KlmuLDyK.BqcCruYqI
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\0\0\vK6DlZmwtIGIfoOSo42ghYl7iJGchLzN\hoKGlNCImYSNgoqRnYjMurivt5qgh5-1t6y8laW6rM3DvrvMw7zLl8O6z5KlmuLDyK.BqcCruYqI
+Content Type: application/javascript
+
+Uri: https://voodc.com/embed/0/0/w7CDmJm-r4GHfYOSo42ghYl7iJGchNKZ/hoKGlNCImYSNgoqRnYjMurivt5qgh5-1t6y8laW6rM3DvrvMw7zLl8O6z5KlmuLDyK.BqcCruYqI
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\0\0\w7CDmJm-r4GHfYOSo42ghYl7iJGchNKZ\hoKGlNCImYSNgoqRnYjMurivt5qgh5-1t6y8laW6rM3DvrvMw7zLl8O6z5KlmuLDyK.BqcCruYqI
+Content Type: application/javascript
+
+Uri: https://voodc.com/embed/0/0/wJmDmJnHnIGKgoOSo42ghYl7iJGchOKj/hoKGlNCImYSNgoqRnYjMurivt5qgh5-1t6y8laW6rM3DvrvMw7zLl8O6z5KlmuLDyK.BqcCruYqI
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\0\0\wJmDmJnHnIGKgoOSo42ghYl7iJGchOKj\hoKGlNCImYSNgoqRnYjMurivt5qgh5-1t6y8laW6rM3DvrvMw7zLl8O6z5KlmuLDyK.BqcCruYqI
+Content Type: application/javascript
+
+Uri: https://voodc.com/embed/0/0/xpuDmJnIvIGEgIOSo42ghYl7h5WchNya/hoKGlNCImYSNgoqRnYjMurivt5qgh5-1t6y8laW6rM3DvrvMw7zLl8O6z5KlmuLDyK.BqcCruYqI
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\0\0\xpuDmJnIvIGEgIOSo42ghYl7h5WchNya\hoKGlNCImYSNgoqRnYjMurivt5qgh5-1t6y8laW6rM3DvrvMw7zLl8O6z5KlmuLDyK.BqcCruYqI
+Content Type: application/javascript
+
+Uri: https://voodc.com/embed/0/0/yIuDmJmkroGEgoOSo42ghYl7h5WchJ62/hoKGlNCImYSNgoqRnYjMurivt5qgh5-1t6y8laW6rM3DvrvMw7zLl8O6z5KlmuLDyK.BqcCruYqI
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\0\0\yIuDmJmkroGEgoOSo42ghYl7h5WchJ62\hoKGlNCImYSNgoqRnYjMurivt5qgh5-1t6y8laW6rM3DvrvMw7zLl8O6z5KlmuLDyK.BqcCruYqI
+Content Type: application/javascript
+
+Uri: https://voodc.com/embed/0/0/yr2DmJmb3IGHe4OSo42ghYl7h5WchNTM/hoKGlNCImYSNgoqRnYjMurivt5qgh5-1t6y8laW6rM3DvrvMw7zLl8O6z5KlmuLDyK.BqcCruYqI
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\0\0\yr2DmJmb3IGHe4OSo42ghYl7h5WchNTM\hoKGlNCImYSNgoqRnYjMurivt5qgh5-1t6y8laW6rM3DvrvMw7zLl8O6z5KlmuLDyK.BqcCruYqI
+Content Type: application/javascript
+
+Uri: https://voodc.com/embed/0/0/zLODl5nI3oGIf4OSo42ghYl7h5WchNen/hoKGlNCImYSNgoqRnYjMurivt5qgh5-1t6y8laW6rM3DvrvMw7zLl8O6z5KlmuLDyK.BqcCruYqI
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\0\0\zLODl5nI3oGIf4OSo42ghYl7h5WchNen\hoKGlNCImYSNgoqRnYjMurivt5qgh5-1t6y8laW6rM3DvrvMw7zLl8O6z5KlmuLDyK.BqcCruYqI
+Content Type: application/javascript
+
+Uri: https://voodc.com/embed/85818c989d889e8c847a8597a08c98898b.html
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\85818c989d889e8c847a8597a08c98898b.html
+Content Type: text/html
+
+Uri: https://voodc.com/embed/85818c989d899a86847a85989c889885857c.html
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\85818c989d899a86847a85989c889885857c.html
+Content Type: text/html
+
+Uri: https://voodc.com/embed/85818c989d899a86847a85989c8d98858580.html
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\85818c989d899a86847a85989c8d98858580.html
+Content Type: text/html
+
+Uri: https://voodc.com/embed/85818c989d899a86847a85989c8f98858582.html
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\85818c989d899a86847a85989c8f98858582.html
+Content Type: text/html
+
+Uri: https://voodc.com/embed/85818c989d899c84847a85989e909885877b.html
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\85818c989d899c84847a85989e909885877b.html
+Content Type: text/html
+
+Uri: https://voodc.com/embed/85818c989d899c84847a85989f889885877d.html
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\85818c989d899c84847a85989f889885877d.html
+Content Type: text/html
+
+Uri: https://voodc.com/embed/85818c989d899c84847a85989f8a9885877f.html
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\85818c989d899c84847a85989f8a9885877f.html
+Content Type: text/html
+
+Uri: https://voodc.com/embed/85818c989d899c84847a85989f8c98858781.html
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\85818c989d899c84847a85989f8c98858781.html
+Content Type: text/html
+
+Uri: https://voodc.com/embed/85818c989d899e8b847a8598a18c9885897b.html
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\85818c989d899e8b847a8598a18c9885897b.html
+Content Type: text/html
+
+Uri: https://voodc.com/embed/85818c989d899e8b847a8598a18e9885897d.html
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\85818c989d899e8b847a8598a18e9885897d.html
+Content Type: text/html
+
+Uri: https://voodc.com/embed/85818c989d8a9c8c847a8598a28f98858a7e.html
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\85818c989d8a9c8c847a8598a28f98858a7e.html
+Content Type: text/html
+
+Uri: https://voodc.com/embed/85818c989d8b9b8c847a85959f8798868483.html
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\85818c989d8b9b8c847a85959f8798868483.html
+Content Type: text/html
+
+Uri: https://voodc.com/embed/85818c989d8b9f88847a8595a08998868583.html
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\85818c989d8b9f88847a8595a08998868583.html
+Content Type: text/html
+
+Uri: https://voodc.com/embed/85818c989d8b9f88847a8595a08b98868682.html
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\85818c989d8b9f88847a8595a08b98868682.html
+Content Type: text/html
+
+Uri: https://voodc.com/embed/85818c989d8c9a8c847a8595a38898868882.html
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\85818c989d8c9a8c847a8595a38898868882.html
+Content Type: text/html
+
+Uri: https://voodc.com/embed/85818c989d8c9c8a847a8595a38a9886897a.html
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\embed\85818c989d8c9c8a847a8595a38a9886897a.html
+Content Type: text/html
+
+Uri: https://waust.at/c.js
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\c.js
+Content Type: application/x-javascript
+
+Uri: https://widgets.amung.us/draw/?w=colored&n=2184&c=000000ffffff&p=left
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\draw\index.htm
+Content Type: image/png
+
+Uri: https://www.capoplay.net/canal1.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal1.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal11.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal11.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal12.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal12.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal13.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal13.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal14.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal14.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal15.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal15.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal16.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal16.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal17.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal17.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal18.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal18.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal19.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal19.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal2.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal2.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal20.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal20.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal21.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal21.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal22.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal22.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal23.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal23.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal24.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal24.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal25.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal25.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal26.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal26.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal27.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal27.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal28.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal28.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal29.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal29.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal3.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal3.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal30.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal30.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal31.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal31.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal32.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal32.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal33.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal33.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal34.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal34.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal35.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal35.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal36.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal36.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal37.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal37.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal38.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal38.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal39.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal39.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal4.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal4.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal40.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal40.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal41.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal41.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal42.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal42.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal43.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal43.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal44.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal44.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal45.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal45.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal46.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal46.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal47.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal47.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal48.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal48.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/canal49.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal49.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/capodeportes.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\capodeportes.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/capodeportes2.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\capodeportes2.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/capodeportes3.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\capodeportes3.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/capodeportes4.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\capodeportes4.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/capodeportes5.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\capodeportes5.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/capodeportes6.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\capodeportes6.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/laliga1.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\laliga1.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/laliga2.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\laliga2.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/laliga3.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\laliga3.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/laliga4.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\laliga4.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/laliga5.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\laliga5.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/laliga6.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\laliga6.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/laliga7.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\laliga7.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/laliga8.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\laliga8.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/premier1.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\premier1.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/premier2.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\premier2.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/premier3.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\premier3.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/premier4.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\premier4.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/premier5.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\premier5.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/premier6.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\premier6.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/premier7.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\premier7.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/premier8.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\premier8.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/winsports.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\winsports.php.html
+Content Type: text/html
+
+Uri: https://www.capoplay.net/winsportsplus.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\winsportsplus.php.html
+Content Type: text/html
+
+Uri: https://www.elitegoltv.pl/2025/arsenal-vs-aston-villa-j19-en-vivo.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\2025\arsenal-vs-aston-villa-j19-en-vivo.php-3.html
+Content Type: text/html
+
+Uri: https://www.elitegoltv.pl/2025/chelsea-vs-bournemouth-j19-en-vivo.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\2025\chelsea-vs-bournemouth-j19-en-vivo.php-3.html
+Content Type: text/html
+
+Uri: https://www.elitegoltv.pl/2025/manchester-united-vs-wolves-j19-en-vivo.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\2025\manchester-united-vs-wolves-j19-en-vivo.php-3.html
+Content Type: text/html
+
+Uri: https://www.elitegoltv.pl/2025/west-ham-vs-brighton-j19-en-vivo.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\2025\west-ham-vs-brighton-j19-en-vivo.php-3.html
+Content Type: text/html
+
+Uri: https://www.elitegoltv.pl/canal-12.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-12.php.html
+Content Type: text/html
+
+Uri: https://www.elitegoltv.pl/canal-15.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-15.php.html
+Content Type: text/html
+
+Uri: https://www.elitegoltv.pl/canal-18.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-18.php.html
+Content Type: text/html
+
+Uri: https://www.elitegoltv.pl/canal-21.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-21.php.html
+Content Type: text/html
+
+Uri: https://www.elitegoltv.pl/canal-24.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-24.php.html
+Content Type: text/html
+
+Uri: https://www.elitegoltv.pl/canal-27.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-27.php.html
+Content Type: text/html
+
+Uri: https://www.elitegoltv.pl/canal-30.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-30.php.html
+Content Type: text/html
+
+Uri: https://www.elitegoltv.pl/canal-35.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-35.php.html
+Content Type: text/html
+
+Uri: https://www.elitegoltv.pl/canal-38.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-38.php.html
+Content Type: text/html
+
+Uri: https://www.elitegoltv.pl/canal-43.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-43.php.html
+Content Type: text/html
+
+Uri: https://www.elitegoltv.pl/canal-46.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-46.php.html
+Content Type: text/html
+
+Uri: https://www.elitegoltv.pl/favicon.ico
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\favicon-2.ico
+Content Type: image/x-icon
+
+Uri: https://www.elitegoltv.pl/home.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\home.php-1.html
+Content Type: text/html
+
+Uri: https://www.elitegoltv.pl/layout1.css
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\layout1-1.css
+Content Type: text/css
+
+Uri: https://www.elitegoltv.pl/layout2.css
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\layout2-2.css
+Content Type: text/css
+
+Uri: https://www.elitegoltv.pl/legal.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\legal.php-2.html
+Content Type: text/html
+
+Uri: https://www.elitegoltv.pl/logo.png
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\logo-2.png
+Content Type: image/png
+
+Uri: https://www.elitegoltv.pl/programacion.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\programacion.php-2.html
+Content Type: text/html
+
+Uri: https://www.elitegoltv.pl/spriteup2.png
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\spriteup2-1.png
+Content Type: image/png
+
+Uri: https://www.elitegoltv.pl/tiempo.js
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\tiempo-2.js
+Content Type: application/javascript
+
+Uri: https://www.googletagmanager.com/gtag/js?id=G-D08FS5MQZG
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\gtag\js-2
+Content Type: application/javascript
+
+Uri: https://www.googletagmanager.com/gtag/js?id=G-DSZVV5EE08
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\gtag\js-4
+Content Type: application/javascript
+
+Uri: https://www.googletagmanager.com/gtag/js?id=G-FZBNPH02Q5
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\gtag\js-5
+Content Type: application/javascript
+
+Uri: https://www.googletagmanager.com/gtag/js?id=G-MR6NKCJ3C1
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\gtag\js
+Content Type: application/javascript
+
+Uri: https://www.googletagmanager.com/gtag/js?id=G-RF152VT1J6
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\gtag\js-3
+Content Type: application/javascript
+
+Uri: https://www.googletagmanager.com/gtag/js?id=G-T1F4PYP435
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\gtag\js-1
+Content Type: application/javascript
+
+Uri: https://www.pelotalibrevivo.net/2025/arsenal-vs-aston-villa-j19-en-vivo.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\2025\arsenal-vs-aston-villa-j19-en-vivo.php-2.html
+Content Type: text/html
+
+Uri: https://www.pelotalibrevivo.net/2025/chelsea-vs-bournemouth-j19-en-vivo.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\2025\chelsea-vs-bournemouth-j19-en-vivo.php-2.html
+Content Type: text/html
+
+Uri: https://www.pelotalibrevivo.net/2025/manchester-united-vs-wolves-j19-en-vivo.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\2025\manchester-united-vs-wolves-j19-en-vivo.php-2.html
+Content Type: text/html
+
+Uri: https://www.pelotalibrevivo.net/2025/west-ham-vs-brighton-j19-en-vivo.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\2025\west-ham-vs-brighton-j19-en-vivo.php-2.html
+Content Type: text/html
+
+Uri: https://www.pelotalibrevivo.net/canal-32.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-32.php.html
+Content Type: text/html
+
+Uri: https://www.pelotalibrevivo.net/canal-40.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-40.php.html
+Content Type: text/html
+
+Uri: https://www.pelotalibrevivo.net/canal-48.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-48.php.html
+Content Type: text/html
+
+Uri: https://www.pelotalibrevivo.net/en-vivo/capo-deportes-2.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\en-vivo\capo-deportes-2.php.html
+Content Type: text/html
+
+Uri: https://www.pelotalibrevivo.net/en-vivo/capo-deportes-4.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\en-vivo\capo-deportes-4.php.html
+Content Type: text/html
+
+Uri: https://www.pelotalibrevivo.net/en-vivo/capo-deportes-5.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\en-vivo\capo-deportes-5.php.html
+Content Type: text/html
+
+Uri: https://www.pelotalibrevivo.net/en-vivo/capo-deportes-6.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\en-vivo\capo-deportes-6.php.html
+Content Type: text/html
+
+Uri: https://www.pelotalibrevivo.net/en-vivo/capo-deportes.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\en-vivo\capo-deportes.php.html
+Content Type: text/html
+
+Uri: https://www.pelotalibrevivo.net/en-vivo/win-sports-plus.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\en-vivo\win-sports-plus.php.html
+Content Type: text/html
+
+Uri: https://www.pelotalibrevivo.net/en-vivo/win-sports.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\en-vivo\win-sports.php.html
+Content Type: text/html
+
+Uri: https://www.pelotalibrevivo.net/favicon.ico
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\favicon-1.ico
+Content Type: image/x-icon
+
+Uri: https://www.pelotalibrevivo.net/home.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\home.php.html
+Content Type: text/html
+
+Uri: https://www.pelotalibrevivo.net/layout1.css
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\layout1.css
+Content Type: text/css
+
+Uri: https://www.pelotalibrevivo.net/layout2.css
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\layout2-1.css
+Content Type: text/css
+
+Uri: https://www.pelotalibrevivo.net/legal.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\legal.php-1.html
+Content Type: text/html
+
+Uri: https://www.pelotalibrevivo.net/logo.png
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\logo-1.png
+Content Type: image/png
+
+Uri: https://www.pelotalibrevivo.net/programacion.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\programacion.php-1.html
+Content Type: text/html
+
+Uri: https://www.pelotalibrevivo.net/spriteup2.png
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\spriteup2.png
+Content Type: image/png
+
+Uri: https://www.pelotalibrevivo.net/tiempo.js
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\tiempo-1.js
+Content Type: application/javascript
+
+Uri: https://www.pirlotv2.pl/
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\index.htm
+Content Type: text/html
+
+Uri: https://www.pirlotv2.pl/2025/arsenal-vs-aston-villa-j19-en-vivo.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\2025\arsenal-vs-aston-villa-j19-en-vivo.php-1.html
+Content Type: text/html
+
+Uri: https://www.pirlotv2.pl/2025/chelsea-vs-bournemouth-j19-en-vivo.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\2025\chelsea-vs-bournemouth-j19-en-vivo.php-1.html
+Content Type: text/html
+
+Uri: https://www.pirlotv2.pl/2025/manchester-united-vs-wolves-j19-en-vivo.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\2025\manchester-united-vs-wolves-j19-en-vivo.php-1.html
+Content Type: text/html
+
+Uri: https://www.pirlotv2.pl/2025/west-ham-vs-brighton-j19-en-vivo.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\2025\west-ham-vs-brighton-j19-en-vivo.php-1.html
+Content Type: text/html
+
+Uri: https://www.pirlotv2.pl/canal-11.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-11.php.html
+Content Type: text/html
+
+Uri: https://www.pirlotv2.pl/canal-14.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-14.php.html
+Content Type: text/html
+
+Uri: https://www.pirlotv2.pl/canal-17.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-17.php.html
+Content Type: text/html
+
+Uri: https://www.pirlotv2.pl/canal-20.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-20.php.html
+Content Type: text/html
+
+Uri: https://www.pirlotv2.pl/canal-23.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-23.php.html
+Content Type: text/html
+
+Uri: https://www.pirlotv2.pl/canal-26.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-26.php.html
+Content Type: text/html
+
+Uri: https://www.pirlotv2.pl/canal-29.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-29.php.html
+Content Type: text/html
+
+Uri: https://www.pirlotv2.pl/canal-34.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-34.php.html
+Content Type: text/html
+
+Uri: https://www.pirlotv2.pl/canal-37.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-37.php.html
+Content Type: text/html
+
+Uri: https://www.pirlotv2.pl/canal-42.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-42.php.html
+Content Type: text/html
+
+Uri: https://www.pirlotv2.pl/canal-45.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-45.php.html
+Content Type: text/html
+
+Uri: https://www.pirlotv2.pl/favicon.ico
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\favicon.ico
+Content Type: image/x-icon
+
+Uri: https://www.pirlotv2.pl/layout0.css
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\layout0.css
+Content Type: text/css
+
+Uri: https://www.pirlotv2.pl/layout2.css
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\layout2.css
+Content Type: text/css
+
+Uri: https://www.pirlotv2.pl/legal.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\legal.php.html
+Content Type: text/html
+
+Uri: https://www.pirlotv2.pl/logo.png
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\logo.png
+Content Type: image/png
+
+Uri: https://www.pirlotv2.pl/programacion.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\programacion.php.html
+Content Type: text/html
+
+Uri: https://www.pirlotv2.pl/spriteup1.png
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\spriteup1.png
+Content Type: image/png
+
+Uri: https://www.pirlotv2.pl/tiempo.js
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\tiempo.js
+Content Type: application/javascript
+
+Uri: https://www.pirlotvenvivo.club/canal-1.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-1.php.html
+Content Type: text/html
+
+Uri: https://www.pirlotvenvivo.club/canal-2.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-2.php.html
+Content Type: text/html
+
+Uri: https://www.pirlotvenvivo.club/canal-3.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-3.php.html
+Content Type: text/html
+
+Uri: https://www.pirlotvenvivo.club/canal-4.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-4.php.html
+Content Type: text/html
+
+Uri: https://www.pirlotvenvivo.club/favicon.ico
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\favicon-5.ico
+Content Type: image/x-icon
+
+Uri: https://www.pirlotvenvivo.club/home.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\home.php-3.html
+Content Type: text/html
+
+Uri: https://www.pirlotvenvivo.club/layout1.css
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\layout1-3.css
+Content Type: text/css
+
+Uri: https://www.pirlotvenvivo.club/layout2.css
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\layout2-5.css
+Content Type: text/css
+
+Uri: https://www.pirlotvenvivo.club/legal.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\legal.php-5.html
+Content Type: text/html
+
+Uri: https://www.pirlotvenvivo.club/logo.png
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\logo-5.png
+Content Type: image/png
+
+Uri: https://www.pirlotvenvivo.club/programacion.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\programacion.php-5.html
+Content Type: text/html
+
+Uri: https://www.pirlotvenvivo.club/spriteup2.png
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\spriteup2-3.png
+Content Type: image/png
+
+Uri: https://www.pirlotvenvivo.club/tiempo.js
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\tiempo-5.js
+Content Type: application/javascript
+
+Uri: https://www.rojadirectaenvivo.pl/2025/arsenal-vs-aston-villa-j19-en-vivo.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\2025\arsenal-vs-aston-villa-j19-en-vivo.php.html
+Content Type: text/html
+
+Uri: https://www.rojadirectaenvivo.pl/2025/chelsea-vs-bournemouth-j19-en-vivo.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\2025\chelsea-vs-bournemouth-j19-en-vivo.php.html
+Content Type: text/html
+
+Uri: https://www.rojadirectaenvivo.pl/2025/manchester-united-vs-wolves-j19-en-vivo.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\2025\manchester-united-vs-wolves-j19-en-vivo.php.html
+Content Type: text/html
+
+Uri: https://www.rojadirectaenvivo.pl/2025/west-ham-vs-brighton-j19-en-vivo.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\2025\west-ham-vs-brighton-j19-en-vivo.php.html
+Content Type: text/html
+
+Uri: https://www.rojadirectaenvivo.pl/favicon.ico
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\favicon-4.ico
+Content Type: image/x-icon
+
+Uri: https://www.rojadirectaenvivo.pl/home2.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\home2.php.html
+Content Type: text/html
+
+Uri: https://www.rojadirectaenvivo.pl/layout0.css
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\layout0-1.css
+Content Type: text/css
+
+Uri: https://www.rojadirectaenvivo.pl/layout2.css
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\layout2-4.css
+Content Type: text/css
+
+Uri: https://www.rojadirectaenvivo.pl/legal.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\legal.php-4.html
+Content Type: text/html
+
+Uri: https://www.rojadirectaenvivo.pl/logo.png
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\logo-4.png
+Content Type: image/png
+
+Uri: https://www.rojadirectaenvivo.pl/programacion.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\programacion.php-4.html
+Content Type: text/html
+
+Uri: https://www.rojadirectaenvivo.pl/spriteup1.png
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\spriteup1-1.png
+Content Type: image/png
+
+Uri: https://www.rojadirectaenvivo.pl/tiempo.js
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\tiempo-4.js
+Content Type: application/javascript
+
+Uri: https://www.tarjetarojaenvivo.club/2025/arsenal-vs-aston-villa-j19-en-vivo.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\2025\arsenal-vs-aston-villa-j19-en-vivo.php-4.html
+Content Type: text/html
+
+Uri: https://www.tarjetarojaenvivo.club/2025/chelsea-vs-bournemouth-j19-en-vivo.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\2025\chelsea-vs-bournemouth-j19-en-vivo.php-4.html
+Content Type: text/html
+
+Uri: https://www.tarjetarojaenvivo.club/2025/manchester-united-vs-wolves-j19-en-vivo.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\2025\manchester-united-vs-wolves-j19-en-vivo.php-4.html
+Content Type: text/html
+
+Uri: https://www.tarjetarojaenvivo.club/2025/west-ham-vs-brighton-j19-en-vivo.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\2025\west-ham-vs-brighton-j19-en-vivo.php-4.html
+Content Type: text/html
+
+Uri: https://www.tarjetarojaenvivo.club/canal-13.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-13.php.html
+Content Type: text/html
+
+Uri: https://www.tarjetarojaenvivo.club/canal-16.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-16.php.html
+Content Type: text/html
+
+Uri: https://www.tarjetarojaenvivo.club/canal-19.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-19.php.html
+Content Type: text/html
+
+Uri: https://www.tarjetarojaenvivo.club/canal-22.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-22.php.html
+Content Type: text/html
+
+Uri: https://www.tarjetarojaenvivo.club/canal-25.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-25.php.html
+Content Type: text/html
+
+Uri: https://www.tarjetarojaenvivo.club/canal-28.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-28.php.html
+Content Type: text/html
+
+Uri: https://www.tarjetarojaenvivo.club/canal-31.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-31.php.html
+Content Type: text/html
+
+Uri: https://www.tarjetarojaenvivo.club/canal-33.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-33.php.html
+Content Type: text/html
+
+Uri: https://www.tarjetarojaenvivo.club/canal-36.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-36.php.html
+Content Type: text/html
+
+Uri: https://www.tarjetarojaenvivo.club/canal-39.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-39.php.html
+Content Type: text/html
+
+Uri: https://www.tarjetarojaenvivo.club/canal-41.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-41.php.html
+Content Type: text/html
+
+Uri: https://www.tarjetarojaenvivo.club/canal-44.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-44.php.html
+Content Type: text/html
+
+Uri: https://www.tarjetarojaenvivo.club/canal-47.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-47.php.html
+Content Type: text/html
+
+Uri: https://www.tarjetarojaenvivo.club/canal-49.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\canal-49.php.html
+Content Type: text/html
+
+Uri: https://www.tarjetarojaenvivo.club/favicon.ico
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\favicon-3.ico
+Content Type: image/x-icon
+
+Uri: https://www.tarjetarojaenvivo.club/home.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\home.php-2.html
+Content Type: text/html
+
+Uri: https://www.tarjetarojaenvivo.club/layout1.css
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\layout1-2.css
+Content Type: text/css
+
+Uri: https://www.tarjetarojaenvivo.club/layout2.css
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\layout2-3.css
+Content Type: text/css
+
+Uri: https://www.tarjetarojaenvivo.club/legal.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\legal.php-3.html
+Content Type: text/html
+
+Uri: https://www.tarjetarojaenvivo.club/logo.png
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\logo-3.png
+Content Type: image/png
+
+Uri: https://www.tarjetarojaenvivo.club/programacion.php
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\programacion.php-3.html
+Content Type: text/html
+
+Uri: https://www.tarjetarojaenvivo.club/spriteup2.png
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\spriteup2-2.png
+Content Type: image/png
+
+Uri: https://www.tarjetarojaenvivo.club/tiempo.js
+File Name: C:\Users\KEVIN\Desktop\Programacion\Pirlo TV\www.pirlotv2.pl\tiempo-3.js
+Content Type: application/javascript
+

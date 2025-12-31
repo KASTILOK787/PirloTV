@@ -1,0 +1,67 @@
+var isMobile = {
+    Android: function() {
+        return navigator.userAgent.match(/Android/i);
+    },
+    BlackBerry: function() {
+        return navigator.userAgent.match(/BlackBerry/i);
+    },
+    iOS: function() {
+        return navigator.userAgent.match(/iPhone|iPad|iPod/i);
+    },
+    Opera: function() {
+        return navigator.userAgent.match(/Opera Mini/i);
+    },
+    Console: function() {
+        return navigator.userAgent.match(/Xbox|Playstation/i);
+    },
+    smartTV: function() {
+        return navigator.userAgent.match(/SMART-TV/i);
+    },	
+    Windows: function() {
+        return navigator.userAgent.match(/IEMobile/i);
+    },
+    MacOSX: function() {
+        return navigator.userAgent.match(/Macintosh/i);
+    },
+    any: function() {
+        return (isMobile.Android() || isMobile.BlackBerry() || isMobile.iOS() || isMobile.Opera() || isMobile.Console() || isMobile.smartTV() || isMobile.Windows());
+    }
+};
+
+var embedded = "m";
+if (!isMobile.any()){
+        embedded = "d";
+}
+			function g(t) {
+				var e = new String("e");
+				e.width = "100%"
+				e.height = "100%";
+				var r = embedded+"/hoKGlNCImYSNgoqRnYjMurivt5qgh5-1t6y8laW6rM3DvrvMw7zLl8O6z5KlmuLDyK.BqcCruYqI/rrqDlZnOuIGLe4OSo42ghYl7iJGchNnL";
+					n = "https://".concat(t, "/player"),
+					a = "".concat(n, "/").concat(r),
+					i = document.createElement("iframe");
+				i.setAttribute("src", a), i.setAttribute("scrolling", "no"), i.setAttribute("frameborder", "0"), i.setAttribute("allow", "autoplay; fullscreen");
+				var s = "allow-scripts allow-top-navigation allow-top-navigation-by-user-activation allow-modals allow-forms allow-orientation-lock allow-pointer-lock allow-popups allow-popups-to-escape-sandbox allow-presentation allow-same-origin";
+                                loaded = true;
+				return "function" == typeof document.hasStorageAccess && "function" == typeof document.requestStorageAccess && (s += " allow-storage-access-by-user-activation"), i.setAttribute("sandbox", s), e.width && i.setAttribute("width", String(e.width)), e.height && i.setAttribute("height", String(e.height)), i
+			}
+var loaded = false;
+
+
+    if (document.hidden){
+}else{
+var para3 = g("voodc.com");
+document.getElementById("rrqnnl-embed").appendChild(para3);
+}
+
+document.addEventListener("visibilitychange", function() {
+    if (document.hidden){
+
+    } else {
+if (loaded == false) {
+var para4 = g("voodc.com");
+document.getElementById("rrqnnl-embed").appendChild(para4);
+loaded = true;
+}
+   }
+});
